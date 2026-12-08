@@ -1,17 +1,13 @@
 # Boulder-County-Foreclosure-Analysis
-
 Analyzing residential foreclosure sale prices compared to county-assessed property values.
 
 ## Project Overview
-
 For this project, I wanted to look at the relationship between residential foreclosure sale prices and county-assessed property values in Boulder County. I also wanted to see how property prices and transaction volumes varied across different cities within the county and how the housing market has changed over time.
 
 ## Research Question
-
 How much higher or lower are residential foreclosure properties sold for in comparison to their assessed values by the county? I also want to see how much this varies across different cities within Boulder County, primarily Boulder, Longmont, and Lafayette.
 
 ## Data Sources
-
 I obtained my data from the Boulder County Assessor's Office. Since the county makes this information publicly accessible, I was able to download the CSV files directly rather than having to scrape the entire website.
 
 The three main datasets I used were:
